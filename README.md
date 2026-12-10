@@ -13,7 +13,7 @@ I use AI tools the way many engineers do: as a guide to learn faster and work mo
 |---|---|---|
 | 01 | [Domain, DNS & Account Security](project-01-domain-and-account-security) | Secured a real small business's domain, DNS, and admin accounts: MFA, account separation, domain takeover protection, HTTPS |
 | 02 | [LLM Prompt Injection Guard](https://github.com/hdwjnky/prompt-injection-guard) | Python screening layer that catches prompt injection and sensitive-data fishing before it reaches an LLM, using cumulative risk scoring, sanitizing vs. blocking, and structured logging |
-| 03 | [Linux Security Labs](https://github.com/hdwjnky/linux-security-labs) | Hands-on Linux hardening in an isolated VMware lab: attacking and hardening SSH (auth.log investigation, key-based auth, ufw, fail2ban), and building an nftables host firewall tested with Kali TCP window and null scans |
+| 03 | [Linux Security Labs](https://github.com/hdwjnky/linux-security-labs) | Three hands-on labs in an isolated VMware lab: attacking and hardening SSH (Hydra brute-force, auth.log investigation, fail2ban, key-only auth, SFTP chroot, TCP Wrappers), a default-deny nftables firewall tested with Kali TCP window and null scans, and firewalld zone hardening with rich-rule allow-lists |
 | 04 | [Network Labs](https://github.com/hdwjnky/network-labs) | TCP handshake analysis and RTT estimation in Wireshark, plus NAT configuration in Cisco Packet Tracer |
 
 ## 🛠️ Skills & Tools
