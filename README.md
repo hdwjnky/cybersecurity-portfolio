@@ -1,52 +1,50 @@
-# Cade Klein: Cybersecurity Portfolio
+# Cade Klein: IT and Cybersecurity Portfolio
 
-Cybersecurity student (AAS → BAS) | Network labs · Linux hardening & firewalls · LLM prompt injection defense · Small-business security
-📍 Austin, TX
+Cybersecurity student at Austin Community College (AAS, continuing to BAS). I build home labs, document real troubleshooting, and secure the accounts and domain of a small business I run.
 
-I learn security by doing it. My projects are hands-on labs and real-world work, including securing the infrastructure of an actual small business I run. Each project documents what I did, why I made each security decision, and the problems I hit along the way.
+Austin, TX area
 
-I use AI tools the way many engineers do: as a guide to learn faster and work more efficiently. Every project here is something I built, tested, and can explain in my own words.
+## Projects
 
-## 📂 Projects
+| Project | What it covers |
+|---|---|
+| [Active Directory Lab](https://github.com/hdwjnky/active-directory-lab) | Windows Server 2025 domain with Group Policy, folder permissions, and delegated password resets. Testing showed the help desk account could still reset the CEO's password, which I traced to Domain Admins and fixed. |
+| [Help Desk Tickets](https://github.com/hdwjnky/help-desk-tickets) | Troubleshooting write-ups, including a real Secure Boot failure, an account lockout, and a shared folder access request. |
+| [Linux Security Labs](https://github.com/hdwjnky/linux-security-labs) | SSH attack and hardening, a default-deny nftables firewall, and firewalld zone hardening, tested from Kali in an isolated lab. |
+| [Domain, DNS, and Account Security](project-01-domain-and-account-security) | Secured a real small business's domain, DNS, and admin accounts with MFA, account separation, and HTTPS. |
+| [LLM Prompt Injection Guard](https://github.com/hdwjnky/prompt-injection-guard) | Python screening layer that scores and blocks prompt injection attempts. Built with AI assistance. |
+| [Network Labs](https://github.com/hdwjnky/network-labs) | TCP handshake and RTT analysis in Wireshark, and static NAT in Cisco Packet Tracer. |
 
-| # | Project | What it covers |
-|---|---|---|
-| 01 | [Domain, DNS & Account Security](project-01-domain-and-account-security) | Secured a real small business's domain, DNS, and admin accounts: MFA, account separation, domain takeover protection, HTTPS |
-| 02 | [LLM Prompt Injection Guard](https://github.com/hdwjnky/prompt-injection-guard) | Python screening layer that catches prompt injection and sensitive-data fishing before it reaches an LLM, using cumulative risk scoring, sanitizing vs. blocking, and structured logging |
-| 03 | [Linux Security Labs](https://github.com/hdwjnky/linux-security-labs) | Three hands-on labs in an isolated VMware lab: attacking and hardening SSH (Hydra brute-force, auth.log investigation, fail2ban, key-only auth, SFTP chroot, TCP Wrappers), a default-deny nftables firewall tested with Kali TCP window and null scans, and firewalld zone hardening with rich-rule allow-lists |
-| 04 | [Network Labs](https://github.com/hdwjnky/network-labs) | TCP handshake analysis and RTT estimation in Wireshark, plus NAT configuration in Cisco Packet Tracer |
+## Skills and Tools
 
-## 🛠️ Skills & Tools
+**IT Support:** Active Directory users and groups, password resets and lockouts, shared folder permissions, Event Viewer, Windows 11, UEFI/BIOS troubleshooting, documentation
 
-**Networking:** TCP/IP, NAT, DNS (A, CNAME, TXT, MX), packet analysis, isolated lab network design
+**Systems:** Windows Server 2025, Group Policy, Ubuntu Server, VMware Workstation
 
-**Systems:** Linux & Windows administration, basic security hardening on both (user accounts & permissions, updates, firewall, SSH), Windows command line
+**Networking:** TCP/IP, DNS, NAT, packet analysis
 
-**Security:** SSH hardening, host firewalls (nftables, ufw), port scan detection, log analysis & incident investigation, MFA & account recovery planning, least privilege, domain takeover prevention, email security (SPF / DMARC), TLS/HTTPS
+**Security:** Least privilege, MFA, SSH hardening, host firewalls (nftables, firewalld, ufw), fail2ban, log analysis
 
-**AI Security:** LLM prompt injection detection and defense
+**Tools:** Wireshark, Cisco Packet Tracer, Kali Linux, nmap, Cloudflare, Git
 
-**Tools:** Wireshark · Cisco Packet Tracer · VMware Workstation · Kali Linux · nmap · nftables · fail2ban · ufw · CrypTool · Cloudflare · Git
+**Scripting:** PowerShell and Bash (basic), Python (beginner)
 
-**Scripting:**
-- **Python:** beginner; built the prompt injection guard with tests
-- **Bash:** basic scripting and command line
-- **PowerShell & CMD:** Windows administration commands
+## How I Work
 
-## 🎓 Education
+I use AI tools to learn faster and to help with code and documentation. I run the labs myself, test the results, and make sure I can explain what I did.
 
-**Associate of Applied Science, Cybersecurity**, Austin Community College (in progress)
-Planning to continue into the Bachelor of Applied Science program
+## Education
 
-## 📜 Certifications
+**Associate of Applied Science, Cybersecurity**, Austin Community College (in progress, 4.0 GPA)
 
-- CompTIA Security+ (planned)
+## Certifications
 
-## 🔒 Ethics
+CompTIA Security+ (studying)
 
-All testing in this portfolio was performed on systems I own or was explicitly authorized to test.
+## Ethics
 
-## 📬 Contact
+All testing was done on systems I own or was authorized to test.
 
-- GitHub: [@hdwjnky](https://github.com/hdwjnky)
-- LinkedIn: [linkedin.com/in/cade-klein-](https://www.linkedin.com/in/cade-klein-)
+## Contact
+
+[GitHub](https://github.com/hdwjnky) · [LinkedIn](https://www.linkedin.com/in/cade-klein-)
