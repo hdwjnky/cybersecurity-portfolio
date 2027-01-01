@@ -17,13 +17,13 @@ Austin, TX area
 
 ## Skills and Tools
 
+**Security:** Least privilege, MFA, SSH hardening, host firewalls (nftables, firewalld, ufw), fail2ban, log analysis
+
 **IT Support:** Active Directory users and groups, password resets and lockouts, shared folder permissions, Event Viewer, Windows 11, UEFI/BIOS troubleshooting, documentation
 
 **Systems:** Windows Server 2025, Group Policy, Ubuntu Server, VMware Workstation
 
 **Networking:** TCP/IP, DNS, NAT, packet analysis
-
-**Security:** Least privilege, MFA, SSH hardening, host firewalls (nftables, firewalld, ufw), fail2ban, log analysis
 
 **Tools:** Wireshark, Cisco Packet Tracer, Kali Linux, nmap, Cloudflare, Git
 
