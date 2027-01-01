@@ -1,6 +1,6 @@
-# Cade Klein: IT and Cybersecurity Portfolio
+# Cade Klein: Cybersecurity Portfolio
 
-Cybersecurity student at Austin Community College (AAS, continuing to BAS). I build home labs, document real troubleshooting, and secure the accounts and domain of a small business I run.
+Cybersecurity student at Austin Community College (AAS, continuing to BAS). I build home labs, test whether the security settings actually work, and fix what doesn't. I also secure the accounts and domain of a small business I run.
 
 Austin, TX area
 
